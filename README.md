@@ -2,7 +2,7 @@
 A comprehensive and accessible multi-section feedback form built with HTML and CSS. This project demonstrates mastery of form structure, diverse input types, and user-centered design for collecting detailed user feedback.
 
 ## Live Demo
-[View the Live Website](michael-confrence-feedback-form.netlify.app)
+[View the Live Website](https://michaels-feedback-form.netlify.app/)
 
 ## Source Code
 [View the Source Code on GitHub](https://github.com/Mikky-leo/Accessible-Conference-Feedback-Form)
