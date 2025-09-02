@@ -2,10 +2,10 @@
 A comprehensive and accessible multi-section feedback form built with HTML and CSS. This project demonstrates mastery of form structure, diverse input types, and user-centered design for collecting detailed user feedback.
 
 ## Live Demo
-View the Live Website <!-- Replace with your actual Netlify link -->
+[View the Live Website](michael-confrence-feedback-form.netlify.app)
 
 ## Source Code
-View the Source Code on GitHub <!-- Replace with your actual GitHub repo link -->
+[View the Source Code on GitHub](https://github.com/Mikky-leo/Accessible-Conference-Feedback-Form)
 
 ## Project Overview
 This project involved creating a professional-grade feedback form for a tech conference. The focus was on building an intuitive, accessible user experience that handles various input methods while maintaining a clean, modern aesthetic through pure CSS styling.
@@ -47,19 +47,18 @@ techconnect-feedback/
 ├── survey.css          # Main stylesheet
 
 ## How to Run Locally
-Clone the repository:
 
-bash
+1. **Clone the repository:**
+```bash
 git clone https://github.com/your-username/techconnect-feedback.git
-Navigate to the project directory:
-
-bash
+```
+2. **Navigate to the project directory:**
+```bash
 cd techconnect-feedback
-Open the index.html file in your web browser:
-
-You can simply double-click the file, or
-
-Use a local development server (e.g., with VS Code's Live Server extension).
+```
+3. **Open the index.html file in your web browser:**
+- You can simply double-click the file, or
+- Use a local development server (e.g., with VS Code's Live Server extension).
 
 ## What I Learned & Demonstrated
 How to structure complex forms with semantic HTML for accessibility
