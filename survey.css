@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #4b6cb7;
+    color: white;
+    border-radius: 5px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Form Sections */
+fieldset {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Input Styles */
+label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Radio Buttons - Simple Number Rating */
+.number-rating {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.number-rating input[type="radio"] {
+    display: none;
+}
+
+.number-label {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    background: #f9f9f9;
+}
+
+.number-rating input[type="radio"]:checked + .number-label {
+    background: #4b6cb7;
+    color: white;
+    border-color: #4b6cb7;
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Submit Button */
+.form-actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.submit-btn {
+    background: #4b6cb7;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #3a5999;
+}
+
+.required-note {
+    margin-top: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Simple Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .number-rating {
+        flex-wrap: wrap;
+    }
+    
+    header {
+        padding: 15px;
+    }
+}

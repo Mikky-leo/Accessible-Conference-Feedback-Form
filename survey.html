@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
+        <title>TechConnect 2025 Conference Feedback Form</title>
+        <link href="survey.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <header> 
+                <h1>TechConnect 2025 Conference Feedback</h1>
+                <p>Your opinion helps us improve future events. Please take a few minutes to share your experience</p>
+            </header>
+            <form id="survey-form" onsubmit="return false;"> <!-- I disabled form submission for demonstration purposes. In a production environment, this would include: action="/submit-feedback" method="POST" and a server-side validation -->  
+                <fieldset>
+                    <legend>Attendee Information</legend>
+                    <label for="full-name">Full Name * <input type="text" id="full-name" name="name" placeholder="Enter your full name" required></label>
+                    <label for="email">Email * <input type="email" id="email" name="email" placeholder="Enter your email" required></label>
+                    <label for="role"> Primary Role *
+                        <select id="role" name="role" required>
+                        <option value="" disabled selected>Select your role</option>
+                        <option value="developer">Developer</option>
+                        <option value="designer">Designer</option>
+                        <option value="product-manager">Product Manager</option>
+                        <option value="student">Student</option>
+                        <option value="other">Other</option>
+                    </select>
+                    </label>
+                </fieldset>
+                <fieldset class="conference-rating">
+                    <legend>Conference Rating</legend>
+                    <p class="rating-description">Please rate the following aspects (1 = Poor, 5 = Excellent)</p>
+    
+                    <!-- Content Quality -->
+                    <div class="rating-item">
+                        <label>Content Quality</label>
+                        <div class="number-rating">
+                            <input type="radio" id="content-1" name="content-rating" value="1" required>
+                            <label for="content-1" class="number-label">1</label>
+                            
+                            <input type="radio" id="content-2" name="content-rating" value="2">
+                            <label for="content-2" class="number-label">2</label>
+                            
+                            <input type="radio" id="content-3" name="content-rating" value="3">
+                            <label for="content-3" class="number-label">3</label>
+                            
+                            <input type="radio" id="content-4" name="content-rating" value="4">
+                            <label for="content-4" class="number-label">4</label>
+                            
+                            <input type="radio" id="content-5" name="content-rating" value="5">
+                            <label for="content-5" class="number-label">5</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Speaker Presentations -->
+                    <div class="rating-item">
+                        <label>Speaker Presentations</label>
+                        <div class="number-rating">
+                            <input type="radio" id="speaker-1" name="speaker-rating" value="1" required>
+                            <label for="speaker-1" class="number-label">1</label>
+                            
+                            <input type="radio" id="speaker-2" name="speaker-rating" value="2">
+                            <label for="speaker-2" class="number-label">2</label>
+                            
+                            <input type="radio" id="speaker-3" name="speaker-rating" value="3">
+                            <label for="speaker-3" class="number-label">3</label>
+                            
+                            <input type="radio" id="speaker-4" name="speaker-rating" value="4">
+                            <label for="speaker-4" class="number-label">4</label>
+                            
+                            <input type="radio" id="speaker-5" name="speaker-rating" value="5">
+                            <label for="speaker-5" class="number-label">5</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Venue & Facilities -->
+                    <div class="rating-item">
+                        <label>Venue & Facilities</label>
+                        <div class="number-rating">
+                            <input type="radio" id="venue-1" name="venue-rating" value="1" required>
+                            <label for="venue-1" class="number-label">1</label>
+                            
+                            <input type="radio" id="venue-2" name="venue-rating" value="2">
+                            <label for="venue-2" class="number-label">2</label>
+                            
+                            <input type="radio" id="venue-3" name="venue-rating" value="3">
+                            <label for="venue-3" class="number-label">3</label>
+                            
+                            <input type="radio" id="venue-4" name="venue-rating" value="4">
+                            <label for="venue-4" class="number-label">4</label>
+                            
+                            <input type="radio" id="venue-5" name="venue-rating" value="5">
+                            <label for="venue-5" class="number-label">5</label>
+                        </div>
+                    </div>
+    
+                    <!-- Overall Experience -->
+                    <div class="rating-item">
+                        <label>Overall Experience</label>
+                        <div class="number-rating">
+                            <input type="radio" id="overall-1" name="overall-rating" value="1" required>
+                            <label for="overall-1" class="number-label">1</label>
+                            
+                            <input type="radio" id="overall-2" name="overall-rating" value="2">
+                            <label for="overall-2" class="number-label">2</label>
+                            
+                            <input type="radio" id="overall-3" name="overall-rating" value="3">
+                            <label for="overall-3" class="number-label">3</label>
+                            
+                            <input type="radio" id="overall-4" name="overall-rating" value="4">
+                            <label for="overall-4" class="number-label">4</label>
+                            
+                            <input type="radio" id="overall-5" name="overall-rating" value="5">
+                            <label for="overall-5" class="number-label">5</label>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Session Feedback</legend>
+                    <p>Which sessions did you attend? (Select all that apply)</p>
+                    <label for="session1"> <input type="checkbox" id="session1" name="session-keynote" value="keynote"> Keynote: Future of Web Development</label>
+                    <label for="session2"> <input type="checkbox" id="session2" name="session-ai" value="ai"> AI Integration Workshop</label>
+                    <label for="session3"> <input type="checkbox" id="session3" name="session-ux" value="ux"> UX Design Principles</label>
+                    <label for="session4"> <input type="checkbox" id="session4" name="session-cloud" value="cloud"> Cloud Infrastructure Panel</label>
+                    <label for="session5"> <input type="checkbox" id="session5" name="session-career" value="career"> Career Growth in Tech</label>
+                    <p>What was your favourite session or aspect of the conference?</p>
+                    <label for="favorite-session"> <input type="text" id="favorite-session" name="favorite-session" placeholder="Tell us what you enjoyed most"></label>
+                </fieldset>
+                <fieldset>
+                    <legend>Future Interests</legend>
+                    <p>What topics would you like to see in future conferences? (Select all that apply?)</p>
+                    <label for="topic1"> <input type="checkbox" id="topic1" name="topic-webdev" value="webdev"> Advanced Web Development</label>
+                    <label for="topic2"> <input type="checkbox" id="topic2" name="topic-ai" value="ai-ml"> AI & Machine Learning</label>
+                    <label for="topic3"> <input type="checkbox" id="topic3" name="topic-devops" value="devops"> DevOps & Infrastructure</label>
+                    <label for="topic4"> <input type="checkbox" id="topic4" name="topic-security" value="security"> Cybersecurity</label>
+                    <label for="topic5"> <input type="checkbox" id="topic5" name="topic-career" value="career-growth"> Career Growth & Leadership</label>
+                    <p>Additional suggestions for improvement:</p>
+                    <label for="suggestions"> <textarea id="suggestions" name="suggestions" rows="4" placeholder="What can we do better next time?"></textarea></label>
+                </fieldset>
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Submit Feedback</button>
+                    <p class="required-note">* indicates required fields</p>
+                </div>
+            </form>
+        </div>
+    </body>
+</html>
